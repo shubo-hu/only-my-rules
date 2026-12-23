@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "only-my-rules",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "A skill that finds the rules your agents made up and wrote down as if you had asked for them.",
   "author": {
     "name": "Shubo Hu",

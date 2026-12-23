@@ -4,7 +4,7 @@ description: "Keep rules from piling up in the files that agents read as the use
 license: MIT
 metadata:
   author: shubo-hu
-  version: "0.1.0"
+  version: "0.1.1"
 ---
 
 # Auditing instruction files

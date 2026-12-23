@@ -51,9 +51,7 @@ Download this repository, zip the folder `skills/only-my-rules`, and upload the 
 npx skills add shubo-hu/only-my-rules
 ```
 
-It lets you pick your tool. This command and the Antigravity one use Vercel's [skills](https://github.com/vercel-labs/skills) installer, which needs Node.js. You can also copy `skills/only-my-rules` by hand.
-
-The folder follows the open [Agent Skills](https://agentskills.io/specification) format, so tools that support it should be able to read it. I have only used it with Claude.
+It lets you pick your tool. This command and the Antigravity one use Vercel's [skills](https://github.com/vercel-labs/skills) installer, which needs Node.js. You can also copy the folder `skills/only-my-rules` yourself: it follows the open [Agent Skills](https://agentskills.io/specification) format. I have only used it with Claude.
 
 ## Making it yours
 

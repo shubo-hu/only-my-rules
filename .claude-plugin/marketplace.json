@@ -1,0 +1,14 @@
+{
+  "name": "only-my-rules",
+  "description": "A skill that finds the rules your agents made up and wrote down as if you had asked for them.",
+  "owner": {
+    "name": "Shubo Hu"
+  },
+  "plugins": [
+    {
+      "name": "only-my-rules",
+      "source": "./",
+      "description": "A skill that finds the rules your agents made up and wrote down as if you had asked for them."
+    }
+  ]
+}

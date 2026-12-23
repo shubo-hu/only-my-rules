@@ -2,15 +2,16 @@
 
 [English](README.md) | 简体中文
 
- skill：Agent 自己加规则，却写成了你钦点的样子。使用本 skill 让 agent 的钦定变回原形。
- 
-exp:
+skill：Agent 自己加规则，却写成了你钦点的样子。使用本 skill 让 agent 的钦定变回原形。
+
+例：
+
 | `CLAUDE.md` 里的规则 | 谁说的 |
 |---|---|
 | 用中文回复。 | ✅ 你 |
 | 改动超过 3 个文件前先问。 | ❌ 没人 |
 | 用户偏好保守的重构。 | ❌ 没人 |
-| 尊重版权。 | ♻️ 小克权重里已经有一百个了|
+| 尊重版权。 | ♻️ 小克权重里已经有一百个了 |
 
 多个代理共用说明文件时，可能有代理擅自加入不符合用户要求的规则。其他代理之后照着执行，任务里就会多出越来越多不必要的要求。GPT的防御，Claude的版权。~~你这个agent，满脑子都只想着自己呢。~~
 
@@ -21,7 +22,6 @@ exp:
 先出报告，人类拍板后再改。
 
 **和官方的区别：** Claude Code 自带的 [`/doctor prompt-audit`](https://github.com/anthropics/skills/blob/main/skills/claude-api/shared/prompt-audit.md) 查规则的时效性，这个查规则的来源。
-
 
 skill 正文是英文，中文提问时一样可用。~~在ANT不封你号的时候~~
 

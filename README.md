@@ -4,6 +4,8 @@ English | [简体中文](README.zh-CN.md)
 
 A skill that finds the rules your agents made up and wrote down as if you had asked for them.
 
+For example:
+
 | Rule in your `CLAUDE.md` | Who said it |
 |---|---|
 | Reply in Chinese. | ✅ You did |
@@ -16,8 +18,6 @@ When several agents share the same instruction files, one of them may add rules 
 It reports first and changes nothing until you decide.
 
 **How it differs from the official one:** Claude Code's own [`/doctor prompt-audit`](https://github.com/anthropics/skills/blob/main/skills/claude-api/shared/prompt-audit.md) checks whether your rules are still current. This one checks where they came from.
-
-The example is made up to show the idea.
 
 ## Install
 
